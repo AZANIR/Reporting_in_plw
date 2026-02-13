@@ -1,0 +1,18 @@
+{
+  "name": "reporting-playwright-examples",
+  "version": "1.0.0",
+  "description": "Навчальний Playwright-проєкт: Reporting — Best practices, Default reporters, External/Cloud, Integration",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:module1": "playwright test tests/01-best-practices/",
+    "test:module2": "playwright test tests/02-default-reporters/",
+    "test:module3": "playwright test tests/03-external-cloud-reporters/",
+    "test:module4": "playwright test tests/04-integrate-reporting/",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
